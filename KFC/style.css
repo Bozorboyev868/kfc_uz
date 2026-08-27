@@ -1,0 +1,368 @@
+
+.btn1{
+    width:150px;
+    border-radius:50px;
+    background-color: red;
+    color:white;
+    border: none;
+}
+.btn2{
+    width:150px;
+    border-radius:50px;
+    background-color: red;
+    color:white;
+    border: none;
+}
+.div1{
+    display: flex;
+    gap: 50px;
+}
+.btn3{
+    width:150px;
+    border-radius:50px;
+    background-color: green;
+    color:white;
+    border: none;
+}
+.btn4{
+    width:270px;
+    border-radius:50px;
+    background-color: red;
+    color:white;
+    border: none;
+}
+.div2 {
+  background-color: #2b2b2b;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+header{
+    background-color: lightgray;
+    text-align: center;
+}
+
+
+
+
+.card1 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card1 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+
+
+.card2 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card2 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.cardlar{
+    display: flex;
+}
+
+.card3 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card3 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.card4 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card4 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.card5 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card5 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+
+
+.card6 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card6 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+
+.cardlar1{
+    display: flex;
+}
+.cardlar2{
+    display: flex;
+}
+
+.card7 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card7 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.card8 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card8 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.card9 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card9 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.card10 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card10 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.card11 {
+    width: 100%;
+    height: 500px;;
+flex-direction: column;
+   
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+  margin: 20px auto;
+}
+
+.card11 img {
+  width: 370px ;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.cardlar3{
+display: flex;
+}
+
+
+footer {
+  width: 100%;
+  background-color: #ffffff;
+  font-family: sans-serif;
+  padding-bottom: 40px;
+}
+
+footer hr {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin-bottom: 30px;
+}
+
+footer > div:nth-of-type(1) {
+  text-align: center;
+  margin-top: -45px;
+  margin-bottom: 40px;
+}
+
+footer > div:nth-of-type(1) img {
+  width: 80px;
+  background: #ffffff;
+  padding: 5px;
+}
+
+
+footer > div:nth-of-type(2) {
+  display: flex;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+footer > div:nth-of-type(2) > div {
+  display: flex;
+  flex-direction: column;
+}
+
+
+footer p {
+  margin: 0 0 12px 0;
+  color: #333333;
+  font-size: 14px;
+}
+
+
+footer > div:nth-of-type(2) > div > p:first-child {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 18px;
+  color: #000000;
+}
+
+
+footer > div:nth-of-type(2) > div:first-child > p:first-child {
+  color: #cc0000;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+footer > div:nth-of-type(2) > div:first-child > p:nth-of-type(2) img {
+  width: 24px;
+  margin-right: 10px;
+  cursor: pointer;
+}
